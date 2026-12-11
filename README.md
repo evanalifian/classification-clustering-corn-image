@@ -50,4 +50,5 @@ Jika kalian ingin menutup project, pastikan jalankan perintah `deactivate` agar 
 
 Kami menggunakan ChatGPT sebagai panduan pengerjaan project ini.
 
-ChatGPT: [https://chatgpt.com/share/6b1bf7d7-b3ac-83ec-bbb3-0279607ee852](https://chatgpt.com/share/6b1bf7d7-b3ac-83ec-bbb3-0279607ee852)
+- [https://chatgpt.com/share/6b1bf7d7-b3ac-83ec-bbb3-0279607ee852](https://chatgpt.com/share/6b1bf7d7-b3ac-83ec-bbb3-0279607ee852)
+- [https://chatgpt.com/c/6b1a8958-dfe4-83ec-be7b-6d100cd59381](https://chatgpt.com/c/6b1a8958-dfe4-83ec-be7b-6d100cd59381)
