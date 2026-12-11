@@ -46,7 +46,7 @@ pip install -r requirements.txt
 
 Jika kalian ingin menutup project, pastikan jalankan perintah `deactivate` agar environment ditutup.
 
-## Out Assistent
+## Our Assistent
 
 Kami menggunakan ChatGPT sebagai panduan pengerjaan project ini.
 
